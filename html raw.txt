@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<title>Curriculum Vitae</title>
+</head>
+<body bgcolor="white">
+<font color="black">
+<i>
+<h1 align="center">Curriculum Vitae</h1>
+<table border="1" align="center" width="100%">
+<tr>
+<td colspan="2"><b>Personal Profile</b></td>
+</tr>
+<tr>
+<td>Name</td>
+<td>Pranamita Das</td>
+</tr>
+<tr>
+<td>Date of Birth</td>
+<td>12th August, 2004</td>
+4
+</tr>
+<tr>
+<td>Email</td>
+<td>pranamitad04@gmail.com</td>
+</tr>
+<tr>
+<td>Nationality</td>
+<td>Bangladesh</td>
+</tr>
+<tr>
+<td colspan="2"><b>Academics</b></td>
+</tr>
+<tr>
+<td>HSC</td>
+<td>Batch-2023, Mohila College Chattagram</td>
+</tr>
+<tr>
+<td>SSC</td>
+<td>Batch-2021, City Government Girls High School</td>
+</tr>
+<tr>
+<td colspan="2"><b>Professional Experience</b></td>
+</tr>
+<tr>
+<td>Experience</td>
+<td>Dance Teacher at Little Jewels School</td>
+</tr>
+<tr>
+<td colspan="2"><b>Skills</b></td>
+</tr>
+<tr>
+<td>skill</td>
+<td>Creative Skills(Dance,Journaling,scrapbooking)</td>
+</tr>
+5
+</table>
+</i>
+</font>
+</body>
+</html>
